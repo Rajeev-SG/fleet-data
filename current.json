@@ -1,7 +1,7 @@
 {
   "schema": "fleet-public/v1",
-  "generated": "2026-11-29 07:00 UTC",
-  "updated_at": "2026-11-29T07:00:16+00:00",
+  "generated": "2026-11-29 19:00 UTC",
+  "updated_at": "2026-11-29T19:00:12+00:00",
   "privacy": {
     "aggregate_only": true,
     "identifiers": false,
@@ -38,14 +38,14 @@
         },
         {
           "label": "CpuUtilization (24h)",
-          "usage": "avg 2.3% \u00b7 peak 3.9%",
+          "usage": "avg 2.3% \u00b7 peak 3.8%",
           "pct": null,
           "state": "ok",
           "detail": "per instance fleet"
         },
         {
           "label": "MemoryUtilization (24h)",
-          "usage": "avg 27.8% \u00b7 peak 28.1%",
+          "usage": "avg 27.8% \u00b7 peak 28.2%",
           "pct": null,
           "state": "ok",
           "detail": "per instance fleet"
@@ -89,14 +89,14 @@
         },
         {
           "label": "Server traffic (month)",
-          "usage": "7.14 GB",
+          "usage": "7.17 GB",
           "pct": 0.0,
           "state": "ok",
           "detail": "20 TiB included \u00b7 in+out counted"
         },
         {
           "label": "Server CPU (24h)",
-          "usage": "avg 26.0% \u00b7 peak 43.7%",
+          "usage": "avg 26.3% \u00b7 peak 42.9%",
           "pct": null,
           "state": "ok",
           "detail": "hypervisor-level metric"
@@ -154,21 +154,21 @@
         },
         {
           "label": "Fast Data Transfer (30d)",
-          "usage": "2.04 GB (MTD 1.92)",
+          "usage": "2.03 GB (MTD 1.94)",
           "pct": 2.0,
           "state": "ok",
           "detail": "Hobby: 100 GB/mo"
         },
         {
           "label": "Function invocations (30d)",
-          "usage": "66,497",
+          "usage": "66,271",
           "pct": 6.6,
           "state": "ok",
           "detail": "Hobby: 1,000,000/mo"
         },
         {
           "label": "Provisioned memory (30d)",
-          "usage": "12.66 GB-hrs",
+          "usage": "12.59 GB-hrs",
           "pct": 3.5,
           "state": "ok",
           "detail": "Hobby: 360 GB-hrs/mo"
@@ -182,7 +182,7 @@
         },
         {
           "label": "Requests 30d (hits+misses)",
-          "usage": "172,120",
+          "usage": "172,005",
           "pct": null,
           "state": "ok",
           "detail": "edge requests served"
