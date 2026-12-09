@@ -1,7 +1,7 @@
 {
   "schema": "fleet-public/v1",
-  "generated": "2026-12-08 19:03 UTC",
-  "updated_at": "2026-12-08T19:03:22+00:00",
+  "generated": "2026-12-09 07:03 UTC",
+  "updated_at": "2026-12-09T07:03:21+00:00",
   "privacy": {
     "aggregate_only": true,
     "identifiers": false,
@@ -75,14 +75,14 @@
         },
         {
           "label": "Server traffic (month)",
-          "usage": "2.33 GB",
+          "usage": "3.84 GB",
           "pct": 0.0,
           "state": "ok",
           "detail": "20 TiB included \u00b7 in+out counted"
         },
         {
           "label": "Server CPU (24h)",
-          "usage": "avg 32.3% \u00b7 peak 123.1%",
+          "usage": "avg 34.4% \u00b7 peak 123.1%",
           "pct": null,
           "state": "ok",
           "detail": "hypervisor-level metric"
@@ -110,7 +110,7 @@
         },
         {
           "label": "Services stopped",
-          "usage": "4",
+          "usage": "2",
           "pct": null,
           "state": "ok"
         }
@@ -140,35 +140,35 @@
         },
         {
           "label": "Fast Data Transfer (30d)",
-          "usage": "2.21 GB (MTD 0.60)",
-          "pct": 2.2,
+          "usage": "2.39 GB (MTD 0.81)",
+          "pct": 2.4,
           "state": "ok",
           "detail": "Hobby: 100 GB/mo"
         },
         {
           "label": "Function invocations (30d)",
-          "usage": "66,511",
-          "pct": 6.7,
+          "usage": "69,147",
+          "pct": 6.9,
           "state": "ok",
           "detail": "Hobby: 1,000,000/mo"
         },
         {
           "label": "Provisioned memory (30d)",
-          "usage": "10.17 GB-hrs",
+          "usage": "10.12 GB-hrs",
           "pct": 2.8,
           "state": "ok",
           "detail": "Hobby: 360 GB-hrs/mo"
         },
         {
           "label": "Fast Origin Transfer (30d)",
-          "usage": "0.29 GB",
-          "pct": 2.9,
+          "usage": "0.31 GB",
+          "pct": 3.1,
           "state": "ok",
           "detail": "Hobby: 10 GB/mo"
         },
         {
           "label": "Requests 30d (hits+misses)",
-          "usage": "185,944",
+          "usage": "198,222",
           "pct": null,
           "state": "ok",
           "detail": "edge requests served"
