@@ -1,7 +1,7 @@
 {
   "schema": "fleet-public/v1",
-  "generated": "2026-12-09 07:03 UTC",
-  "updated_at": "2026-12-09T07:03:21+00:00",
+  "generated": "2026-12-09 19:03 UTC",
+  "updated_at": "2026-12-09T19:03:19+00:00",
   "privacy": {
     "aggregate_only": true,
     "identifiers": false,
@@ -75,14 +75,14 @@
         },
         {
           "label": "Server traffic (month)",
-          "usage": "3.84 GB",
+          "usage": "4.08 GB",
           "pct": 0.0,
           "state": "ok",
           "detail": "20 TiB included \u00b7 in+out counted"
         },
         {
           "label": "Server CPU (24h)",
-          "usage": "avg 34.4% \u00b7 peak 123.1%",
+          "usage": "avg 32.6% \u00b7 peak 110.2%",
           "pct": null,
           "state": "ok",
           "detail": "hypervisor-level metric"
@@ -140,21 +140,21 @@
         },
         {
           "label": "Fast Data Transfer (30d)",
-          "usage": "2.39 GB (MTD 0.81)",
+          "usage": "2.41 GB (MTD 0.84)",
           "pct": 2.4,
           "state": "ok",
           "detail": "Hobby: 100 GB/mo"
         },
         {
           "label": "Function invocations (30d)",
-          "usage": "69,147",
+          "usage": "68,867",
           "pct": 6.9,
           "state": "ok",
           "detail": "Hobby: 1,000,000/mo"
         },
         {
           "label": "Provisioned memory (30d)",
-          "usage": "10.12 GB-hrs",
+          "usage": "10.02 GB-hrs",
           "pct": 2.8,
           "state": "ok",
           "detail": "Hobby: 360 GB-hrs/mo"
@@ -168,7 +168,7 @@
         },
         {
           "label": "Requests 30d (hits+misses)",
-          "usage": "198,222",
+          "usage": "198,322",
           "pct": null,
           "state": "ok",
           "detail": "edge requests served"
