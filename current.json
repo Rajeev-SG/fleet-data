@@ -1,7 +1,7 @@
 {
   "schema": "fleet-public/v1",
-  "generated": "2026-12-18 07:03 UTC",
-  "updated_at": "2026-12-18T07:03:14+00:00",
+  "generated": "2026-12-18 19:03 UTC",
+  "updated_at": "2026-12-18T19:03:17+00:00",
   "privacy": {
     "aggregate_only": true,
     "identifiers": false,
@@ -75,14 +75,14 @@
         },
         {
           "label": "Server traffic (month)",
-          "usage": "13.07 GB",
+          "usage": "13.53 GB",
           "pct": 0.1,
           "state": "ok",
           "detail": "20 TiB included \u00b7 in+out counted"
         },
         {
           "label": "Server CPU (24h)",
-          "usage": "avg 41.5% \u00b7 peak 181.6%",
+          "usage": "avg 42.4% \u00b7 peak 151.6%",
           "pct": null,
           "state": "ok",
           "detail": "hypervisor-level metric"
@@ -140,35 +140,35 @@
         },
         {
           "label": "Fast Data Transfer (30d)",
-          "usage": "2.88 GB (MTD 1.74)",
-          "pct": 2.9,
+          "usage": "2.79 GB (MTD 1.88)",
+          "pct": 2.8,
           "state": "ok",
           "detail": "Hobby: 100 GB/mo"
         },
         {
           "label": "Function invocations (30d)",
-          "usage": "73,384",
-          "pct": 7.3,
+          "usage": "70,662",
+          "pct": 7.1,
           "state": "ok",
           "detail": "Hobby: 1,000,000/mo"
         },
         {
           "label": "Provisioned memory (30d)",
-          "usage": "7.92 GB-hrs",
+          "usage": "7.89 GB-hrs",
           "pct": 2.2,
           "state": "ok",
           "detail": "Hobby: 360 GB-hrs/mo"
         },
         {
           "label": "Fast Origin Transfer (30d)",
-          "usage": "0.39 GB",
-          "pct": 3.9,
+          "usage": "0.35 GB",
+          "pct": 3.5,
           "state": "ok",
           "detail": "Hobby: 10 GB/mo"
         },
         {
           "label": "Requests 30d (hits+misses)",
-          "usage": "230,744",
+          "usage": "207,864",
           "pct": null,
           "state": "ok",
           "detail": "edge requests served"
