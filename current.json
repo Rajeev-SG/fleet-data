@@ -1,7 +1,7 @@
 {
   "schema": "fleet-public/v1",
-  "generated": "2026-12-19 07:03 UTC",
-  "updated_at": "2026-12-19T07:03:16+00:00",
+  "generated": "2026-12-19 19:03 UTC",
+  "updated_at": "2026-12-19T19:03:15+00:00",
   "privacy": {
     "aggregate_only": true,
     "identifiers": false,
@@ -75,14 +75,14 @@
         },
         {
           "label": "Server traffic (month)",
-          "usage": "13.85 GB",
+          "usage": "14.15 GB",
           "pct": 0.1,
           "state": "ok",
           "detail": "20 TiB included \u00b7 in+out counted"
         },
         {
           "label": "Server CPU (24h)",
-          "usage": "avg 45.1% \u00b7 peak 149.6%",
+          "usage": "avg 45.4% \u00b7 peak 87.2%",
           "pct": null,
           "state": "ok",
           "detail": "hypervisor-level metric"
@@ -140,35 +140,35 @@
         },
         {
           "label": "Fast Data Transfer (30d)",
-          "usage": "3.04 GB (MTD 2.15)",
-          "pct": 3.0,
+          "usage": "3.11 GB (MTD 2.25)",
+          "pct": 3.1,
           "state": "ok",
           "detail": "Hobby: 100 GB/mo"
         },
         {
           "label": "Function invocations (30d)",
-          "usage": "72,762",
-          "pct": 7.3,
+          "usage": "73,729",
+          "pct": 7.4,
           "state": "ok",
           "detail": "Hobby: 1,000,000/mo"
         },
         {
           "label": "Provisioned memory (30d)",
-          "usage": "7.94 GB-hrs",
+          "usage": "7.96 GB-hrs",
           "pct": 2.2,
           "state": "ok",
           "detail": "Hobby: 360 GB-hrs/mo"
         },
         {
           "label": "Fast Origin Transfer (30d)",
-          "usage": "0.37 GB",
-          "pct": 3.7,
+          "usage": "0.38 GB",
+          "pct": 3.8,
           "state": "ok",
           "detail": "Hobby: 10 GB/mo"
         },
         {
           "label": "Requests 30d (hits+misses)",
-          "usage": "221,079",
+          "usage": "224,730",
           "pct": null,
           "state": "ok",
           "detail": "edge requests served"
